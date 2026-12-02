@@ -542,3 +542,34 @@ dialog#dlg h3 { margin: 16px 0 6px; font-size: 15px; }
   .p-meta + .bf-blk { margin-top: 10px; }
   .bf-blk ~ .p-sign { margin-top: 8px; }
 }
+
+.grid.bf td.bf-cat, .grid.bf tr.bf-cat td { background: #e6ebf3; font-weight: 700; padding: 4px 6px; border: 1px solid #000; }
+.bf-xl { display: flex; align-items: center; gap: 4px; }
+.bf-xl input { flex: 1 1 auto; min-width: 0; }
+.bf-xl .rm { flex: none; }
+.bf-addrow td { border: 0 !important; padding: 2px 0; }
+.bf-addrow .add { margin: 2px 0 6px; }
+@media screen and (max-width: 720px) {
+  .r-bfc, .bf-cat { display: block; }
+  .bf-cat td { display: block; }
+  .bf-addrow { display: block; }
+  .bf-addrow td { display: block; }
+}
+@media print {
+  .bf-blk { break-inside: auto; }
+  .grid.bf tr.bf-cat { break-after: avoid; }
+  .grid.bf tr.bf-cat td { -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 1px 6px; font-size: 9.5pt; }
+  .bf-xl .rm { display: none; }
+}
+.grid.bf td.bf-xl input { border: 0; }
+@media screen and (max-width: 720px) {
+  .grid td.bf-xl { display: flex; }
+  .grid .bf-cat td { width: 100%; box-sizing: border-box; }
+  .grid td.bf-xl input { border: 1px solid #aab3bf; }
+}
+@media print {
+  .mo-bar { break-after: avoid; }
+}
+@media screen and (max-width: 720px) {
+  .grid tr.bf-cat td, .grid tr.bf-addrow td { grid-column: 1 / -1; }
+}
